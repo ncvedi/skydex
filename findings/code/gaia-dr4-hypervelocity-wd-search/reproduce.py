@@ -3,10 +3,12 @@
 
   python3 reproduce.py            # re-fetch every candidate in catalog.csv from Gaia DR4 and Pan-STARRS DR2,
                                   # recompute v_perp, P(v_perp > 600 / 1000 km/s), the M_G limit and the PS1 motion check
+  python3 reproduce.py --spectra  # also look up archival spectra (SDSS, DESI DR1, LAMOST DR11, SDSS white dwarf
+                                  # catalogues) for every candidate and ruled-out row, via the CfA VizieR mirror
   python3 reproduce.py --search   # also rerun the full-sky DR4 query (about 30-40 min; the anonymous ESA archive
                                   # aborts jobs after 60 s, so the sky is split by source_id into HEALPix chunks)
 
-Needs requests, pandas, numpy. Public archives only (ESA Gaia TAP, MAST PS1 DR2 API)."""
+Needs requests, pandas, numpy. Public archives only (ESA Gaia TAP, MAST PS1 DR2 API, VizieR)."""
 import io, sys, time, os
 import numpy as np, pandas as pd, requests
 from concurrent.futures import ThreadPoolExecutor
@@ -98,6 +100,38 @@ def main():
     k = g[g.verdict.str.contains("D6|LP 40-365")]
     print(f"\nKnown thermonuclear runaways recovered by the DR4 query: {len(k)}")
     print(k.sort_values("P1000", ascending=False)[["source_id", "phot_g_mean_mag", "P1000", "MGmax", "verdict"]].round(2).to_string(index=False))
+    if "--spectra" in sys.argv: spectra_check(cat)
+
+# Spectroscopic catalogues checked for archival spectra (VizieR; the CfA mirror was used because CDS was down).
+SPEC_CATS = {"V/161/zcatdr1": "DESI DR1", "V/154/sdss16": "SDSS DR16", "V/162/dr11l": "LAMOST DR11 LRS", "V/162/dr11wdl": "LAMOST DR11 white dwarfs",
+             "J/ApJS/204/5/table2": "Kleinman+2013 SDSS DR7 WDs", "J/MNRAS/455/3413/table6": "Kepler+2016 SDSS DR12 WDs", "J/MNRAS/455/3413/table7": "Kepler+2016 SDSS DR12 WDs",
+             "J/MNRAS/469/2102/table1": "Anguiano+2017 SDSS DR12 WDs", "B/mk/mktypes": "Skiff spectral types"}
+VIZ = "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+
+def spectra(r):
+    hits = []
+    for ep in (2000.0, 2016.0):
+        dt = ep - 2017.5
+        ra = r["ra_deg_J2017.5"] + r.pmra_masyr * dt / 3.6e6 / np.cos(np.radians(r["dec_deg_J2017.5"])); de = r["dec_deg_J2017.5"] + r.pmdec_masyr * dt / 3.6e6
+        for cat, lab in SPEC_CATS.items():
+            try: t = S.get(VIZ, params={"-source": cat, "-c": f"{ra:.6f}{de:+.6f}", "-c.rs": 2, "-out.add": "_r", "-out": "**", "-out.max": 3}, timeout=120).text
+            except Exception as e: hits.append(f"{lab}: query failed ({e.__class__.__name__})"); continue
+            L = [l for l in t.split("\n") if l.strip() and not l.startswith("#")]
+            if len(L) < 4: continue
+            row = dict(zip(L[0].split("\t"), L[3].split("\t")))
+            if cat == "V/154/sdss16" and not row.get("zsp", "").strip(): continue   # photometry only, no spectrum
+            keep = [k for k in ("Sp-ID", "zsp", "OType", "SubType", "z", "Class", "subClass", "SpType", "Type", "Teff", "logg", "Mass", "rv") if row.get(k, "").strip()]
+            hits.append(f"{lab}: " + ", ".join(f"{k}={row[k].strip()}" for k in keep) + f" (r={row.get('_r', '').strip()}\" at J{ep:.0f})")
+    return r.gaia_dr4_source_id, sorted(set(hits))
+
+def spectra_check(cat):
+    c = cat[cat.verdict.str.startswith(("candidate", "ruled out"))]
+    with ThreadPoolExecutor(4) as ex: res = dict(ex.map(spectra, [r for _, r in c.iterrows()]))
+    print(f"\nArchival spectra for the {len(c)} new candidates (verdict in catalog.csv):")
+    for _, r in c.iterrows():
+        h = res[r.gaia_dr4_source_id]
+        print(f"  {r.gaia_dr4_source_id}  G={r.G:.2f}  {r.verdict}")
+        for x in (h or ["no spectrum found"]): print(f"      {x}")
 
 if __name__ == "__main__":
     main()

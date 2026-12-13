@@ -1,28 +1,22 @@
-73 catalogue rows re-fetched from Gaia DR4; 22 candidates
+73 catalogue rows re-fetched from Gaia DR4; 16 candidates
 
           source_id  phot_g_mean_mag  bp_rp      b  parallax  parallax_error     pm  vperp_lo  P600  P1000  MGmax         gaia_pm             ps1_pm  ps1_track_off_mas  ps1_g_r
- 753282258074487680            19.25   0.29  55.67      0.02            0.38  56.89    682.81  0.76   0.51   8.69  (-55.7, -11.5)      (-44.8, -5.4)               14.0    -0.07
 4701640917282015104            20.48  -0.04 -52.46      0.28            0.35  79.84    603.83  0.80   0.51  10.43  (+40.7, +68.7) no PS1 (dec < -30)                NaN      NaN
 1550155371888013952            20.68   0.31  71.05      0.24            0.66 103.28    544.38  0.70   0.45  11.64 (+17.8, -101.7)     (+41.0, -90.0)              131.0    -0.12
-1909965256386792960            20.82   0.21 -26.77      0.18            0.85 115.59    529.96  0.67   0.43  12.20 (+108.1, -40.8)    (+118.0, -59.5)              148.0     0.05
 1490314000574377600            20.85   0.38  60.51     -0.50            0.91  79.09    925.46  0.63   0.42  12.14   (-79.1, +1.5)     (-83.6, +15.5)               56.0    -0.32
 2745639242188524416            20.05  -0.07 -54.18      0.36            0.49  89.02    500.07  0.69   0.42  10.67  (+15.6, -87.6)      (+2.7, -88.0)               46.0    -0.29
-4894805731390638848            20.94   0.21 -40.18     -0.13            0.99  99.87    549.44  0.61   0.39  12.41  (+95.8, +28.2)     (+69.1, +13.4)              122.0    -0.23
-4297005000285733632            19.20   0.04 -11.76      0.26            0.27  50.52    451.32  0.63   0.36   8.71  (-29.4, -41.1)     (-29.7, -48.2)               49.0    -0.26
+4894805731390638848            20.94   0.21 -40.18     -0.13            0.99  99.87    549.44  0.61   0.40  12.41  (+95.8, +28.2)     (+69.1, +13.4)              122.0    -0.23
+4297005000285733632            19.20   0.04 -11.76      0.26            0.27  50.52    451.32  0.64   0.36   8.71  (-29.4, -41.1)     (-29.7, -48.2)               49.0    -0.26
 5391631948871742464            20.68  -0.36  15.94     -0.01            0.56  52.65    453.46  0.55   0.35  10.91  (+15.2, -50.4) no PS1 (dec < -30)                NaN      NaN
 6314180989790944128            19.44  -0.21  35.25      0.36            0.25  60.99    474.48  0.66   0.34   9.10  (-40.7, -45.5)     (-24.6, -49.1)               90.0    -0.32
 6216585421427829248            20.45   0.11  26.26      0.62            0.48  99.54    428.88  0.60   0.31  11.45  (-88.4, -45.8) no PS1 (dec < -30)                NaN      NaN
 2701128881192428800            20.49   0.07 -32.19      0.75            0.57 120.33    431.76  0.60   0.31  11.88 (-34.3, -115.3)    (-35.1, -115.6)               13.0    -0.08
-1176992013164542336            20.59   0.34  62.73     -0.17            0.71  50.14    438.39  0.47   0.30  11.37  (-18.5, -46.6)      (-8.5, -49.0)               45.0    -0.16
 1223893640150418560            20.83   0.43  52.43     -0.17            0.94  68.90    424.80  0.48   0.30  12.21  (+50.5, -46.8)     (+54.9, -43.8)               32.0    -0.05
-2443123701731035776            20.48   0.48 -65.18     -0.04            0.81  61.50    380.60  0.46   0.29  11.52  (+18.2, -58.8)     (+17.9, -62.4)               27.0     0.10
-6516739344051891712            20.84  -0.18 -55.21     -0.19            0.84  54.22    395.69  0.44   0.28  11.98   (+8.6, -53.5) no PS1 (dec < -30)                NaN      NaN
-1064871788821473152            20.78   0.23  41.77     -0.00            0.68  50.82    353.38  0.44   0.27  11.46  (-37.2, -34.6)     (-43.2, -26.2)               86.0    -0.21
-6402609968369519744            20.87   0.11 -44.15     -0.19            0.83  53.27    392.53  0.43   0.27  11.98  (+37.8, -37.5) no PS1 (dec < -30)                NaN      NaN
+1176992013164542336            20.59   0.34  62.73     -0.17            0.71  50.14    438.39  0.47   0.30  11.37  (-18.5, -46.6)      (-8.5, -49.0)               45.0    -0.16
+6402609968369519744            20.87   0.11 -44.15     -0.19            0.83  53.27    392.53  0.44   0.28  11.98  (+37.8, -37.5) no PS1 (dec < -30)                NaN      NaN
+6516739344051891712            20.84  -0.18 -55.21     -0.19            0.84  54.22    395.69  0.43   0.27  11.98   (+8.6, -53.5) no PS1 (dec < -30)                NaN      NaN
 1689464147961883136            20.84   0.43  45.38     -0.16            0.85  52.56    358.54  0.41   0.26  11.99   (-52.6, +0.8)      (-45.3, +5.1)               61.0     0.05
-   4438247405494656            20.82  -0.13 -42.66     -0.13            1.00  55.43    301.18  0.37   0.23  12.32   (+9.1, -54.7)     (+17.2, -59.2)               43.0    -0.15
- 791356971356536960            20.84   0.16  62.86     -0.40            1.13  54.72    355.18  0.36   0.23  12.62   (-54.3, -6.6)     (-28.9, -17.6)              145.0    -0.01
-1021962763431473280            19.73  -0.41  47.01      0.75            0.23  96.69    469.97  0.53   0.10  10.14  (-14.9, -95.5)     (-16.6, -89.8)               21.0    -0.35
+ 791356971356536960            20.84   0.16  62.86     -0.40            1.13  54.72    355.18  0.37   0.23  12.62   (-54.3, -6.6)     (-28.9, -17.6)              145.0    -0.01
 
 Known thermonuclear runaways recovered by the DR4 query: 10
           source_id  phot_g_mean_mag  P1000  MGmax                          verdict
@@ -36,3 +30,79 @@ Known thermonuclear runaways recovered by the DR4 query: 10
 3335306915849417984            19.08   0.31   8.87    known (El-Badry+2026): hot D6
 5250394728194220800            19.40   0.22   8.52    known (El-Badry+2026): hot D6
 6727110900983876096            13.28   0.00   3.49 known (El-Badry+2026): LP 40-365
+
+Archival spectra for the 22 new candidates (verdict in catalog.csv):
+  4701640917282015104  G=20.48  candidate
+      no spectrum found
+  1550155371888013952  G=20.68  candidate
+      no spectrum found
+  1909965256386792960  G=20.82  ruled out: archival spectrum shows an ordinary DA white dwarf
+      Kepler+2016 SDSS DR12 WDs: SpType=DA:, Teff=8548, logg=7.760 (r=0.759" at J2016)
+      Kepler+2016 SDSS DR12 WDs: SpType=DA:, Teff=8548, logg=7.760 (r=1.099" at J2000)
+      SDSS DR16: Sp-ID=6503-56564-0696, zsp=-0.00029 (r=0.798" at J2016)
+      SDSS DR16: Sp-ID=6503-56564-0696, zsp=-0.00029 (r=1.058" at J2000)
+      Skiff spectral types: SpType=DA: (r=0.77" at J2016)
+      Skiff spectral types: SpType=DA: (r=1.09" at J2000)
+  1490314000574377600  G=20.85  candidate
+      no spectrum found
+  2745639242188524416  G=20.05  candidate
+      no spectrum found
+  4894805731390638848  G=20.94  candidate
+      no spectrum found
+  4297005000285733632  G=19.20  candidate
+      no spectrum found
+  5391631948871742464  G=20.68  candidate
+      no spectrum found
+  6314180989790944128  G=19.44  candidate
+      no spectrum found
+  6216585421427829248  G=20.45  candidate
+      no spectrum found
+  2701128881192428800  G=20.49  candidate
+      no spectrum found
+  1223893640150418560  G=20.83  candidate
+      no spectrum found
+  1176992013164542336  G=20.59  candidate
+      no spectrum found
+  1064871788821473152  G=20.78  ruled out: archival spectrum shows an ordinary DA white dwarf
+      Anguiano+2017 SDSS DR12 WDs: Teff=14899, logg=8.6200, Mass=0.9720 (r=0.2" at J2000)
+      Anguiano+2017 SDSS DR12 WDs: Teff=14899, logg=8.6200, Mass=0.9720 (r=0.8" at J2016)
+      Kepler+2016 SDSS DR12 WDs: SpType=DA, Teff=11712, logg=6.980, Mass=0.27100 (r=0.226" at J2000)
+      Kepler+2016 SDSS DR12 WDs: SpType=DA, Teff=11712, logg=6.980, Mass=0.27100 (r=0.910" at J2016)
+      SDSS DR16: Sp-ID=7447-56746-0800, zsp=0.00010 (r=0.132" at J2000)
+      SDSS DR16: Sp-ID=7447-56746-0800, zsp=0.00010 (r=0.713" at J2016)
+      Skiff spectral types: SpType=DA (r=0.27" at J2000)
+      Skiff spectral types: SpType=DA (r=0.95" at J2016)
+  6516739344051891712  G=20.84  candidate
+      no spectrum found
+  6402609968369519744  G=20.87  candidate
+      no spectrum found
+  1689464147961883136  G=20.84  candidate
+      no spectrum found
+  4438247405494656  G=20.82  ruled out: archival spectrum shows an ordinary DA white dwarf
+      Anguiano+2017 SDSS DR12 WDs: Teff=22550, logg=7.4800, Mass=0.4320 (r=0.3" at J2000)
+      Anguiano+2017 SDSS DR12 WDs: Teff=22550, logg=7.4800, Mass=0.4320 (r=0.7" at J2016)
+      Kleinman+2013 SDSS DR7 WDs: Type=DA, Teff=22173, Mass=0.396 (r=0.190" at J2000)
+      Kleinman+2013 SDSS DR7 WDs: Type=DA, Teff=22173, Mass=0.396 (r=0.742" at J2016)
+      SDSS DR16: Sp-ID=2340-53733-0392, zsp=-0.00069 (r=0.204" at J2000)
+      SDSS DR16: Sp-ID=2340-53733-0392, zsp=-0.00069 (r=0.746" at J2016)
+      Skiff spectral types: SpType=DA (r=0.18" at J2000)
+      Skiff spectral types: SpType=DA (r=0.72" at J2016)
+  791356971356536960  G=20.84  candidate
+      no spectrum found
+  1021962763431473280  G=19.73  ruled out: archival spectrum fits an ordinary white dwarf (DESI pipeline class; not inspected by eye)
+      DESI DR1: OType=STAR, SubType=WD, z=4.08120252e-05, Type=TGT (r=0.172" at J2016)
+      DESI DR1: OType=STAR, SubType=WD, z=4.08120252e-05, Type=TGT (r=1.375" at J2000)
+  753282258074487680  G=19.25  ruled out: archival spectrum shows an ordinary DA white dwarf
+      Anguiano+2017 SDSS DR12 WDs: Teff=9677, logg=8.0330, Mass=0.6180 (r=0.2" at J2000)
+      Anguiano+2017 SDSS DR12 WDs: Teff=9677, logg=8.0330, Mass=0.6180 (r=0.9" at J2016)
+      Kleinman+2013 SDSS DR7 WDs: Type=DA, Teff=9580, Mass=0.722 (r=0.257" at J2000)
+      Kleinman+2013 SDSS DR7 WDs: Type=DA, Teff=9580, Mass=0.722 (r=0.714" at J2016)
+      Skiff spectral types: SpType=DA (r=0.23" at J2000)
+      Skiff spectral types: SpType=DA (r=0.73" at J2016)
+  2443123701731035776  G=20.48  ruled out: archival spectrum shows an ordinary DA white dwarf
+      Anguiano+2017 SDSS DR12 WDs: Teff=7924, logg=8.1900, Mass=0.7070 (r=0.3" at J2000)
+      Anguiano+2017 SDSS DR12 WDs: Teff=7924, logg=8.1900, Mass=0.7070 (r=0.7" at J2016)
+      Kleinman+2013 SDSS DR7 WDs: Type=DA, Teff=8109, Mass=0.738 (r=0.515" at J2000)
+      Kleinman+2013 SDSS DR7 WDs: Type=DA, Teff=8109, Mass=0.738 (r=0.534" at J2016)
+      Skiff spectral types: SpType=DA (r=0.48" at J2016)
+      Skiff spectral types: SpType=DA (r=0.53" at J2000)
