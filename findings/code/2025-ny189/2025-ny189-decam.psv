@@ -1,0 +1,24 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name N. Chaturvedi
+# measurers
+! name N. Chaturvedi
+# telescope
+! name Blanco 4-m
+! aperture 4.0
+! design Reflector
+! detector CCD
+# comment
+! line Precovery of 2025 NY189 in archival DECam exposures (NOIRLab Astro Data Archive)
+! line c4d_190601_092101_ooi_g_v1, c4d_190628_061842_ooi_g_v1, c4d_190628_062041_ooi_g_v1 (90 s, g)
+! line obsTime is mid-exposure (DATE-OBS + 45 s)
+! line Images taken by the original DECam observing programs (public archive data)
+! line Detections identified by the measurer; positions taken from NOIRLab Source Catalog DR2
+! line (NSC DR2 astrometry is tied to Gaia DR2)
+permID|provID    |trkSub|mode|stn |obsTime                 |ra          |dec         |rmsRA|rmsDec|astCat|mag  |rmsMag|band
+      |2025 NY189|      | CCD|W84 |2019-06-01T09:21:46.655Z|295.6134236 |-28.7848867 |0.10 |0.10  |Gaia2 |22.76|0.09  |g
+      |2025 NY189|      | CCD|W84 |2019-06-28T06:19:27.141Z|294.8959749 |-28.8723531 |0.15 |0.15  |Gaia2 |23.04|0.13  |g
+      |2025 NY189|      | CCD|W84 |2019-06-28T06:21:26.188Z|294.8959582 |-28.8723519 |0.15 |0.15  |Gaia2 |22.72|0.09  |g

@@ -1,0 +1,24 @@
+{
+ "fit": "rubin+alerts",
+ "n": 101,
+ "tmax_yr": 1000000.0,
+ "neptune_massless": false,
+ "classes": {
+  "L5 tadpole": 101
+ },
+ "nominal": "L5 tadpole",
+ "phi_center_nominal": 301.8395080566406,
+ "half_amp_nominal": 7.3920135498046875,
+ "half_amp_median": 7.3920135498046875,
+ "half_amp_p16_p84": [
+  7.1762847900390625,
+  7.6840972900390625
+ ],
+ "libration_period_yr": 9610.76923076923,
+ "half_amp_nominal_smoothed": 7.094509277343775,
+ "half_amp_smoothed_median": 7.094509277343775,
+ "half_amp_smoothed_p16_p84": [
+  6.880432128906278,
+  7.380560913085958
+ ]
+}

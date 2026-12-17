@@ -1,0 +1,22 @@
+{
+ "span_myr": 4500,
+ "n_clones_incl_nominal": 40,
+ "still_L5": 40,
+ "nominal_still_L5": true,
+ "exits": [],
+ "survivors_at_myr": {
+  "1000": 40,
+  "2000": 40,
+  "3000": 40,
+  "4000": 40,
+  "4500": 40
+ },
+ "half_amplitude_deg_while_L5": {
+  "nominal": 8.4,
+  "median": 8.4,
+  "p16": 7.8,
+  "p84": 9.2,
+  "max_survivor": 10.0
+ },
+ "checkpoint": false
+}

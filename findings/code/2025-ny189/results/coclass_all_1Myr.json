@@ -1,0 +1,24 @@
+{
+ "fit": "all",
+ "n": 101,
+ "tmax_yr": 1000000.0,
+ "neptune_massless": false,
+ "classes": {
+  "L5 tadpole": 101
+ },
+ "nominal": "L5 tadpole",
+ "phi_center_nominal": 301.8572082519531,
+ "half_amp_nominal": 7.2332763671875,
+ "half_amp_median": 7.2378387451171875,
+ "half_amp_p16_p84": [
+  7.0774688720703125,
+  7.347564697265625
+ ],
+ "libration_period_yr": 9610.76923076923,
+ "half_amp_nominal_smoothed": 6.937537231445333,
+ "half_amp_smoothed_median": 6.942044067382824,
+ "half_amp_smoothed_p16_p84": [
+  6.785141601562458,
+  7.050335693359358
+ ]
+}

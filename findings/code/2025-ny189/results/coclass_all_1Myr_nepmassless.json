@@ -1,0 +1,18 @@
+{
+ "fit": "all",
+ "n": 21,
+ "tmax_yr": 1000000.0,
+ "neptune_massless": true,
+ "classes": {
+  "circulating": 21
+ },
+ "nominal": "circulating",
+ "phi_center_nominal": 171.3450927734375,
+ "half_amp_nominal": 179.996826171875,
+ "half_amp_median": 179.99392700195312,
+ "half_amp_p16_p84": [
+  179.98936157226564,
+  179.99680786132814
+ ],
+ "libration_period_yr": null
+}
